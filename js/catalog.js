@@ -31,8 +31,12 @@
     list.replaceChildren(
       ...result.slice((page - 1) * pageSize, page * pageSize).map(productCard),
     );
+    const totalPrice = result.reduce((sum, product) => sum + product.price, 0);
+    const averagePrice = result.length ? totalPrice / result.length : 0;
     document.querySelector("#result-count").textContent =
-      "Найдено товаров: " + result.length;
+      "Найдено товаров: " +
+      result.length +
+      (result.length ? ". Средняя цена: " + money(averagePrice) : "");
     document.querySelector("#empty-state").hidden = result.length !== 0;
     pagination.replaceChildren();
     for (let i = 1; i <= pages; i++) {
