@@ -1,4 +1,3 @@
-/* Mobile First: один столбец — базовое состояние. */
 .site-header {
   display: flex;
   flex-wrap: wrap;

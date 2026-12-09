@@ -21,7 +21,6 @@ if (orderForm) {
   if (id && [...orderForm.elements.product.options].some((o) => o.value === id))
     orderForm.elements.product.value = id;
 }
-// Тема и корзина восстанавливаются между страницами и после перезагрузки.
 const themeButton = document.querySelector(".theme-toggle");
 function syncTheme() {
   document.documentElement.dataset.theme = ShopStore.theme;

@@ -1,4 +1,3 @@
-// Данные всегда выводятся как текст, без HTML-интерполяции.
 const money = (value) =>
   new Intl.NumberFormat("ru-RU", {
     style: "currency",

@@ -1,4 +1,3 @@
-// Нативный dialog: фокус удерживается браузером, Escape закрывает окно.
 (() => {
   const dialog = document.querySelector("#orderDialog");
   if (!dialog) return;

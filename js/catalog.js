@@ -57,7 +57,6 @@
     page = 1;
     render();
   });
-  // reset срабатывает до сброса браузером значений контролов.
   filters.addEventListener("reset", () => {
     setTimeout(() => {
       page = 1;

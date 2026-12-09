@@ -1,4 +1,3 @@
-// Состояние хранит только известные id и количество. Цены берутся из data.js.
 const ShopStore = (() => {
   const key = "shopproject-kr4-v1";
   let state = { cart: [], favorites: [], theme: "light", promo: "" };
@@ -29,7 +28,7 @@ const ShopStore = (() => {
       state.promo = saved.promo === "START10" ? "START10" : "";
     }
   } catch {
-    /* Повреждённое или недоступное хранилище не ломает магазин. */
+
   }
   function save() {
     try {

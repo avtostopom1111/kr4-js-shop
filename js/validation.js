@@ -1,4 +1,3 @@
-// Клиентская проверка. Учебная заявка не отправляется по сети.
 document.querySelectorAll("[data-validate]").forEach((form) => {
   const message = form.querySelector(".form-message");
   const fields = ["name", "email", "phone", "product", "agreement"];
